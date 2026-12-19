@@ -8,11 +8,10 @@ My custom theme for rEFInd. No specific style or color palette, just a nice clea
 OS Icons are from and licensed under GPL-3.0 license:
 - https://github.com/2KAbhishek/refind2k
 
-Tool, function, small selection and other icons are from:
+Tool, function and other icons are from:
 - https://github.com/indgy/refind-bsd-black
 
-The big selection icon is from:
-- https://github.com/lukechilds/refind-ambience
+The selection backgrounds are original to this theme.
 
 
 ## License
