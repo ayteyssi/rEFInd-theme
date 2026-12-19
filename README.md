@@ -2,7 +2,7 @@
 
 A clean, minimal dark theme for rEFInd.
 
-This is a modified version of [NilsPvR/rEFInd-nils](https://github.com/NilsPvR/rEFInd-nils) by Nils van Rijsinge. It was modified in December 2026 by Aymeric with the help of [Claude](https://claude.com/claude-code), **specifically for an Ubuntu + Windows 11 dual boot**.
+This is a modified version of [NilsPvR/rEFInd-nils](https://github.com/NilsPvR/rEFInd-nils) by Nils van Rijsinge. It was modified in December 2026 by [ayteyssi](https://github.com/ayteyssi) with the help of [Claude](https://claude.com/claude-code), **specifically for an Ubuntu + Windows 11 dual boot**.
 
 ![Rendered preview of the theme with Windows 11 and Ubuntu as boot options.](./rEFInd-nils.png)
 
